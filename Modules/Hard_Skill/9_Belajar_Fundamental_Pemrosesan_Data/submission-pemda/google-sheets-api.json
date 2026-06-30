@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "triple-zenith-466406-v6",
+  "private_key_id": "d659c73b6293358a818649532d3209b664521d87",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQDTV939myyMlJ0D\n9tA8qxYmYvPd2doXGsZQTAAaltky3bHL84uGQ25ig4Uhb7Abk8FnQ4qXClBhMMW7\nKNDadz3TuCza/3WZriBU1LNAZSmZG5Z9MaLzQYtgUdtQFqRfHf501Vd5JihxMH3T\nTCqY6Ld/p6FVkigBrA0J4MJK/fQgZu1Voqrtyg1OKH8sndIpdOK0PphEP3aVMxjo\nhuUv7AaWYEMmEiEVHj3vzk6K/A+b5qL9oReQdOIaXk3TDIolHo8HtJj84mF4Skly\nw3LbSj5YydsSLa0wQyteBQKox7qXy6bUYUY1dl8J/bBcZb5mG6cJTCNjoO55kIAf\nBwrB4UCnAgMBAAECggEAXb48T+jcBlFHIkKAlGB49zbuH8opZBUywNwtMZ4WomrW\nmfYhvcC8PkNDMpUVYu4Tm+fIGf3vsGSPWFie50B78qTfdJZahfvICIi+J8KXhHvJ\nsSdqtYatuWAlrO0WJMCrpQwafDjSOH6/WRGQVXnoJt3mgIvPZgp4UBjbZaMmfZYK\n8NWkFLugU3F4/sAkrNa9xSkYkxyT8cgpEVtwkCaGOXrx8AQoi3AbsWgsrb9bKn3Z\nGknm0qRmx+mu4H4gPpZ7FnHp3itXxn+EZEeVTZ5nCdfgQoyGshV7RX3I1pG2oFQG\nLDVRRy7TVBAN9S5YmEOgAilgnLTfNnJ1AkUgiWUFwQKBgQD9rad0q19fgmf1uAl8\nxBTCCtFtLMRinAP5/vBl2cl7HT842x4BtMOu+0hGfkj3VALRp4wu/Y0ZE7Hp5B4H\ny//k5r55we65GfSauzgSJOg75Rtay5xg/tkuWyuVfPfGLseLyOEz4Q+MplxpNS43\nglazGvjMWkxssC8L3LmqVpaIZwKBgQDVRwaPUgvgaRlpmJH/ASvz33f1ZrPZN7+w\nc93/eE/nWMOFP8yiPobWFKD1/htgp2Di89Gkw3ifKWStOCTy4T51dTVnEYPzzmPj\naG6AJ3lPZXben+KBIvlnNE5XwUwnu+j9kCyl3nthZgtDhdlCiYlE2Mbvk8FCSOJC\nE+HQ5BFdwQKBgA3CtLm0bhj9NuxyTjlxXXrlIVUdv41lzyVpedrchHxkKsDHygnn\np1G/mb0RLp4T9Y8v2n/WCyhYFCeO0z4zB6+AAMcUCQILcWRPUYxSajKNi/1R3Cq6\nyEcmdOfH/pzGftaLUAQDaleD0rF2TAqAzHkstmBHaavfpr2q/HtL9SBzAoGAZ6wj\n2y0lyssr6DGa3ltCc0RwemCXEgLQckSQaCuio7F5MV+G6GL+hjf22jzQMBaMuSWO\nBcpi6vNjFfSRuWKWSuBTuitAehYcZiGQfUky5c5LjwInR2Cp3WoGnw++Jh5orkEU\nAvj3/qts1EDPEFHs4QODCFhJfCATo80oWrNSYcECgYAaN22yFeDKt/xyu1FCProe\nDVk1deWGB6AJrGjJKXwd4H54lmDT5eRxCmK/sa1rm9L8clRiiZ9qflC5OCmdOsGf\nvWARfDOj2oc7osY5dSPeOgNgE/PwPy6FwO5Z2r2R++godCDMMvy0CkRpbJch3Ac3\n/Oy6yLqbgFlfnNVzxUJYOg==\n-----END PRIVATE KEY-----\n",
+  "client_email": "umar-383@triple-zenith-466406-v6.iam.gserviceaccount.com",
+  "client_id": "117349626908510227267",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/umar-383%40triple-zenith-466406-v6.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

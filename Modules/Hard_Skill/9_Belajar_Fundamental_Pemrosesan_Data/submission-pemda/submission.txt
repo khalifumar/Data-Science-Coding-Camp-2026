@@ -1,0 +1,18 @@
+Cara menjalankan skrip ETL pipeline:
+1. Pastikan Anda berada di virtual environment atau environment Python yang tepat.
+2. Install semua dependencies yang diperlukan menggunakan `pip install -r requirements.txt`.
+3. Jalankan pipeline dengan mengeksekusi file utama menggunakan command `python main.py` di terminal.
+4. Hasil scrape dan transformasi akan tersimpan otomatis di `products.csv`.
+
+Cara menjalankan unit test pada skrip yang Anda buat:
+1. Pastikan modul `pytest` telah terpasang (sudah ada di requirements.txt).
+2. Jalankan perintah `python -m pytest tests/` di terminal pada folder proyek Anda.
+3. Ini akan secara otomatis mensimulasikan proses extract(dengan mock), transform, dan load, lalu memberikan laporan sukses / gagal.
+
+Cara menjalankan test coverage:
+1. Pastikan modul `pytest-cov` telah terpasang (sudah ada di requirements.txt).
+2. Jalankan perintah `python -m pytest --cov=utils tests/` pada folder proyek Anda.
+3. Ini akan menampilkan persentase coverage test terhadap folder `utils`.
+
+URL Googlesheets:
+https://docs.google.com/spreadsheets/d/1OdGrIqjw8EmcvDotYi9Ykjj1K9IglyxLwoIayTPH1Gs/edit?usp=sharing
